@@ -42,3 +42,129 @@ Your code must be implemented to be as performant as possible. Additionally, be 
 
 
 **Good luck :)**
+
+
+# Doubly Linked List Implementation
+
+Implementación de una **Doubly Linked List (Lista Doblemente Enlazada)** en Python.
+
+Incluye:
+
+- Inserción en head
+- Inserción en tail
+- Eliminación por índice
+- Eliminación de duplicados
+- Búsqueda de elementos
+- Cálculo de tamaño
+- Suite de pruebas unitarias
+- Ejecución interactiva desde terminal
+
+---
+
+## 📦 Requisitos
+
+- Python 3.8+
+
+Verificar versión:
+
+```bash
+python3 --version
+```
+
+---
+
+## ▶ Ejecutar las pruebas unitarias
+
+Desde la raíz del proyecto:
+
+```bash
+python3 -m unittest discover -s tests
+```
+
+Si todo está correcto deberías ver:
+
+```
+Ran X tests in Xs
+OK
+```
+
+---
+
+## 🧪 Ejecutar un archivo de prueba específico
+
+```bash
+python3 -m unittest tests/test_linked_lists.py
+```
+
+---
+
+## 💻 Uso interactivo desde la terminal
+
+Puedes interactuar con la lista directamente usando Python:
+
+```bash
+python3
+```
+
+Luego:
+
+```python
+from src.linked_list import LinkedList
+
+dll = LinkedList()
+
+dll.insert_head(3)
+dll.insert_head(1)
+dll.insert_tail(5)
+dll.insert_tail(5)
+
+dll.display()
+# 1 <-> 3 <-> 5 <-> 5 <-> None
+
+print("Size:", dll.size())
+print("Index of 5:", dll.search_element(5))
+
+dll.remove_duplicates()
+dll.display()
+# 1 <-> 3 <-> 5 <-> None
+```
+
+---
+
+## 🏗 Estructura del Proyecto
+
+```
+.
+├── src/
+│   └── linked_list.py
+├── tests/
+│   └── test_linked_lists.py
+└── README.md
+```
+
+---
+
+## 🧠 Complejidad Temporal
+
+| Operación            | Complejidad |
+|----------------------|-------------|
+| insert_head          | O(1)        |
+| insert_tail          | O(1)        |
+| search_element       | O(n)        |
+| remove_by_index      | O(n)        |
+| remove_duplicates    | O(n)        |
+| size                 | O(n)        |
+
+---
+
+## 📌 Notas
+
+- Implementación sin librerías externas.
+- Se mantiene referencia a `head` y `tail`.
+- La lista soporta valores duplicados (hasta que se llamé `remove_duplicates()`).
+
+---
+
+## 👨‍💻 Autor
+
+David
